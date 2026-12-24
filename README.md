@@ -1,4 +1,4 @@
-Système de détection d'intrusions (IDS) – CIC-IDS2017
+Système de détection d'intrusions 
 
 Ce projet consiste à développer un système de détection d'intrusions basé sur le Machine Learning.
 
