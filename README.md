@@ -1,6 +1,6 @@
 Système de détection d'intrusions (IDS) – CIC-IDS2017
 
-Ce projet, réalisé dans le cadre du Master 1 Administration et Sécurité des Réseaux (ASR), consiste à développer un système de détection d'intrusions basé sur le Machine Learning.
+Ce projet consiste à développer un système de détection d'intrusions basé sur le Machine Learning.
 
 Il utilise le dataset CIC-IDS2017 pour détecter et classifier différents types de trafic réseau, notamment les attaques DoS, DDoS, PortScan et les activités malveillantes.
 
